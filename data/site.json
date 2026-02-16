@@ -1,0 +1,33 @@
+{
+  "id": "d6d4ee0e-e5a8-4744-ac3d-4704f402fee1",
+  "siteTitle": "عنوان سایت من",
+  "headerMenu": [
+    {
+      "id": "d7d02e85-835a-4433-b5c5-a01d35c11b66",
+      "title": "عنوان",
+      "slug": "music"
+    }
+  ],
+  "branding": {
+    "firstName": "نام",
+    "lastName": "نام خانوادگی",
+    "title": "عنوان حرفه‌ای"
+  },
+  "contact": {
+    "email": "",
+    "messagingText": ""
+  },
+  "pages": [
+    {
+      "id": "932edf43-5e5f-41b3-ad59-c0652dd38c48",
+      "title": "عنوان",
+      "slug": "music",
+      "content": [
+        {
+          "type": "text",
+          "value": "یک سایت عالی برای موزیک"
+        }
+      ]
+    }
+  ]
+}
